@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>eetsmakeluc - Homepage Prototype</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Satisfy&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-row">
+        <a href="#" class="brand">eetsmakeluc</a>
+        <nav class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#shop">Nony's Shop</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a href="#book" class="btn btn-primary">Check beschikbaarheid</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="badge">Chef-led dining experience met fijne energie</p>
+            <h1>Van eerste idee naar onvergetelijke avond, zonder stress.</h1>
+            <p class="lead">
+              Voor diners, catering en workshops met karakter. Jij geniet met je
+              gasten, wij regelen smaak, flow en sfeer tot in de puntjes.
+            </p>
+            <div class="cta-row">
+              <a href="#book" class="btn btn-primary">Plan mijn ervaring</a>
+              <a href="#shop" class="btn btn-secondary">Proef Nony's Shop</a>
+            </div>
+            <ul class="proof-list">
+              <li>200+ gasten bediend</li>
+              <li>Voorstel binnen 24 uur</li>
+              <li>Volledig op maat (allergieproof)</li>
+            </ul>
+          </div>
+          <figure class="hero-image-card">
+            <img src="./Hero.jpg" alt="Sfeervol gerecht van eetsmakeluc" />
+          </figure>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="container">
+          <h2>Kies je ervaring</h2>
+          <p class="section-copy">Kies je route en ontvang snel een voorstel dat klopt met jouw groep, budget en vibe.</p>
+          <div class="cards">
+            <article class="card">
+              <h3>Shared Dining</h3>
+              <p>Voor verjaardagen, vrienden en teams die samen willen genieten aan een rijk gevulde tafel.</p>
+              <a href="#book" class="text-link">Bekijk dineropties</a>
+            </article>
+            <article class="card">
+              <h3>Catering</h3>
+              <p>Royale buffetstijl met opvallende smaken. Perfect voor events met veel beweging en sfeer.</p>
+              <a href="#book" class="text-link">Ontvang een offerte</a>
+            </article>
+            <article class="card">
+              <h3>Workshops</h3>
+              <p>Interactief koken zonder stijf gedoe. Leren, lachen en direct proeven wat je maakt.</p>
+              <a href="#book" class="text-link">Reserveer workshop</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section insta-strip">
+        <div class="container">
+          <h2>Instagram energie, live aan jouw tafel</h2>
+          <p class="section-copy">Gebruik hier je beste beelden: close-ups van gerechten, people shots en achter-de-schermen chaos.</p>
+          <div class="insta-grid">
+            <figure class="insta-item">
+              <img src="./Schermafbeelding 2026-04-14 om 15.37.26.png" alt="Instagram gerecht close-up" />
+            </figure>
+            <figure class="insta-item">
+              <img src="./Schermafbeelding 2026-04-14 om 15.37.38.png" alt="Instagram shared dining sfeer" />
+            </figure>
+            <figure class="insta-item">
+              <img src="./Schermafbeelding 2026-04-14 om 15.37.47.png" alt="Instagram food presentatie" />
+            </figure>
+            <figure class="insta-item">
+              <img src="./Schermafbeelding 2026-04-14 om 15.38.04.png" alt="Instagram chef en food sfeer" />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="shop" class="section section-alt">
+        <div class="container">
+          <h2>Nony's Shop</h2>
+          <p class="section-copy">Geef bezoekers een snelle eerste aankoop: bestsellers, heldere smaakprofielen en lage drempel naar checkout.</p>
+          <div class="cards">
+            <article class="card product-card">
+              <img src="./Schermafbeelding 2026-04-14 om 15.38.27.png" alt="Nony's Chili Jam productbeeld" class="product-image" />
+              <h3>Chili Jam</h3>
+              <p>Mild of hot - favoriet bij kaasplanken en shared starters - 6,00 EUR</p>
+              <button class="btn btn-primary add-cart">Voeg toe</button>
+            </article>
+            <article class="card product-card">
+              <img src="./Schermafbeelding 2026-04-14 om 15.38.59.png" alt="Nony's Crispy Chili Oil productbeeld" class="product-image" />
+              <h3>Crispy Chili Oil</h3>
+              <p>Crispy, kruidig en direct verslavend op noodles of eggs - 6,00 EUR</p>
+              <button class="btn btn-primary add-cart">Voeg toe</button>
+            </article>
+            <article class="card product-card">
+              <img src="./Schermafbeelding 2026-04-14 om 15.37.38.png" alt="Nony's Onion Chutney productbeeld" class="product-image" />
+              <h3>Onion Chutney</h3>
+              <p>Zoet-hartig en perfect als burger of kaas booster - 6,00 EUR</p>
+              <button class="btn btn-primary add-cart">Voeg toe</button>
+            </article>
+          </div>
+          <div class="cart-bar">
+            <strong>Cart preview:</strong>
+            <span id="cart-count">0 items</span>
+            <a href="#book" class="btn btn-secondary">Start snelle checkout</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <div class="container">
+          <h2>FAQ</h2>
+          <div class="faq-list">
+            <details>
+              <summary>Kunnen jullie rekening houden met allergieën?</summary>
+              <p>Ja. We stemmen menu en werkwijze af op allergieën, voorkeuren en dieetwensen.</p>
+            </details>
+            <details>
+              <summary>Hoe snel krijg ik reactie?</summary>
+              <p>Je krijgt meestal binnen 24 uur een helder voorstel met volgende stap.</p>
+            </details>
+            <details>
+              <summary>Waarom nu al boeken?</summary>
+              <p>Populaire data lopen snel vol. Vroeg plannen geeft meer keuze in menu en timing.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="book" class="section cta-final">
+        <div class="container cta-final-row">
+          <div>
+            <h2>Zullen we jouw datum vastzetten?</h2>
+            <p>Laat 3 details achter en ontvang een persoonlijk voorstel binnen 24 uur.</p>
+          </div>
+          <form class="lead-form">
+            <input type="text" placeholder="Je naam" required />
+            <input type="email" placeholder="Je e-mail" required />
+            <select required>
+              <option value="">Waar ben je naar op zoek?</option>
+              <option>Shared Dining</option>
+              <option>Catering</option>
+              <option>Workshop</option>
+              <option>Nony's Shop</option>
+            </select>
+            <button type="submit" class="btn btn-primary">Ontvang mijn voorstel</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
